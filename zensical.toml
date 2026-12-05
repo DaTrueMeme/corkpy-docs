@@ -1,18 +1,17 @@
 [project]
-site_url = "https://www.example.com/"
-site_name = "Documentation"
-# site_description = "Your project description"
-# site_author = "Your name"
+site_url = "https://datruememe.github.io/corkpy-docs"
+site_name = "CorkPy Docs"
+site_description = "Official documentation for CorkPy"
+site_author = "DaTrueMeme"
 
-# copyright = "Copyright &copy; 2026 Your name"
+copyright = "Copyright &copy; 2026 DaTrueMeme"
 
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
+repo_url = "https://github.com/datruememe/corkpy-docs"
+repo_name = "datruememe/corkpy-docs"
 # edit_uri = "edit/main/docs/"
 
 nav = [
   { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -21,7 +20,7 @@ nav = [
 [project.theme]
 # variant = "classic"
 # custom_dir = "overrides"
-# favicon = "images/favicon.png"
+favicon = "assets/logo.svg"
 language = "en"
 features = [
   "announce.dismiss",
@@ -52,7 +51,7 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
+logo = "assets/logo_full.png"
 
 # [project.theme.icon]
 # logo = "lucide/smile"
