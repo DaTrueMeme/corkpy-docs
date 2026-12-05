@@ -31,6 +31,36 @@ nav = [
     { "Layers" = "rendering/layers.md" },
     { "2D overlay" = "rendering/overlay2d.md" },
   ] },
+  { "Animation" = [
+    { "Skeletal animation" = "animation/animator.md" },
+  ] },
+  { "Physics" = [
+    { "Collision" = "physics/collision.md" },
+    { "Character controller" = "physics/character-controller.md" },
+    { "Rigid bodies" = "physics/rigidbody.md" },
+    { "Ray casting" = "physics/raycasting.md" },
+  ] },
+  { "AI" = [
+    { "Navigation grid" = "ai/navigation.md" },
+    { "Agents and crowds" = "ai/agents.md" },
+  ] },
+  { "Audio" = [
+    { "3D audio mixer" = "audio/mixer.md" },
+  ] },
+  { "Input" = [
+    { "Gamepad controller" = "input/controller.md" },
+  ] },
+  { "Utilities" = [
+    { "Moving along a track" = "utilities/move-on-track.md" },
+  ] },
+  { "Debug" = [
+    { "Debug overlay" = "debug/debug-overlay.md" },
+  ] },
+  { "Reference" = [
+    { "API index" = "reference/api-index.md" },
+    { "Limits and constants" = "reference/limits.md" },
+    { "License and credits" = "reference/license.md" },
+  ] },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
