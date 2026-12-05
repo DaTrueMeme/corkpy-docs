@@ -11,7 +11,26 @@ repo_name = "datruememe/corkpy-docs"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
+  { "Home" = "index.md" },
+  { "Getting started" = [
+    { "Installation" = "getting-started/installation.md" },
+    { "Quickstart" = "getting-started/quickstart.md" },
+    { "Core concepts" = "getting-started/concepts.md" },
+  ] },
+  { "Rendering" = [
+    { "The renderer" = "rendering/renderer.md" },
+    { "Scene, nodes and transforms" = "rendering/scene-and-nodes.md" },
+    { "Camera" = "rendering/camera.md" },
+    { "Primitives and meshes" = "rendering/primitives-and-meshes.md" },
+    { "Loading models" = "rendering/models.md" },
+    { "Materials" = "rendering/materials.md" },
+    { "Lighting and shadows" = "rendering/lighting.md" },
+    { "Volumetric fog" = "rendering/fog.md" },
+    { "Batching (GPU instancing)" = "rendering/batch.md" },
+    { "Level of detail" = "rendering/lod.md" },
+    { "Layers" = "rendering/layers.md" },
+    { "2D overlay" = "rendering/overlay2d.md" },
+  ] },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
